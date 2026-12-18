@@ -1,5 +1,9 @@
 # AI Theft Detection
 
+[**Open live demo**](https://sanjai944.github.io/demos/vision/)
+
+Try a photo or allow camera access. The browser demo uses TensorFlow.js COCO-SSD for person detection and keeps frames on the device. The desktop version below uses YOLOv8 with optional Telegram alerts.
+
 A webcam monitor by [Sanjai T.](https://sanjai944.github.io/) for spaces where an unexpected visitor warrants a closer look.
 
 YOLOv8 detects **people**. The model cannot identify theft, intent, or whether someone has permission to enter. Review alerts yourself. A detection alone is never evidence of wrongdoing.
